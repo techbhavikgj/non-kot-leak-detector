@@ -1,0 +1,20 @@
+dish,ingredient,grams_per_plate,price_inr
+Paneer Butter Masala,paneer,180,320
+Paneer Butter Masala,butter,25,320
+Paneer Butter Masala,cooking_oil,10,320
+Paneer Tikka,paneer,150,300
+Paneer Tikka,butter,5,300
+Paneer Tikka,cooking_oil,8,300
+Chicken Tikka,chicken,220,380
+Chicken Tikka,butter,5,380
+Chicken Tikka,cooking_oil,8,380
+Butter Chicken,chicken,200,360
+Butter Chicken,butter,40,360
+Butter Chicken,cooking_oil,5,360
+Chicken Biryani,chicken,180,280
+Chicken Biryani,cooking_oil,20,280
+Veg Biryani,cooking_oil,20,220
+Dal Tadka,butter,15,180
+Dal Tadka,cooking_oil,10,180
+Butter Naan,butter,8,60
+Jeera Rice,cooking_oil,5,140
