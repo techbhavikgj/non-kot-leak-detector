@@ -1,0 +1,22 @@
+{
+  "restaurant_name": "Saffron Leaf Kitchen",
+  "business_date": "2026-12-19",
+  "kitchen_waste_tolerance_pct": 5.0,
+  "parcel_container_tolerance": 2,
+  "unbilled_covers_threshold": 5,
+  "bill_per_cover_low_pct": 30.0,
+  "cash_share_high_pp": 25.0,
+  "cash_shortfall_tolerance_inr": 100,
+  "key_ingredients": [
+    "paneer",
+    "chicken",
+    "butter",
+    "cooking_oil"
+  ],
+  "signature_dish_for_ingredient": {
+    "paneer": "Paneer Butter Masala",
+    "chicken": "Chicken Tikka",
+    "butter": "Butter Chicken",
+    "cooking_oil": "Chicken Biryani"
+  }
+}

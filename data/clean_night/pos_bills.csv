@@ -1,0 +1,126 @@
+bill_id,captain,shift,order_type,table_no,covers,amount_inr,payment_mode
+B1001,Meena,lunch,dine_in,1,2,760,upi
+B1002,Meena,lunch,dine_in,2,3,560,cash
+B1003,Meena,lunch,dine_in,3,4,1460,upi
+B1004,Meena,lunch,dine_in,4,3,640,card
+B1005,Meena,lunch,dine_in,5,2,560,upi
+B1006,Meena,lunch,dine_in,6,4,1060,cash
+B1007,Meena,lunch,dine_in,7,5,1300,upi
+B1008,Meena,lunch,dine_in,8,3,500,cash
+B1009,Meena,lunch,dine_in,9,2,640,upi
+B1010,Meena,lunch,dine_in,10,4,1360,cash
+B1011,Meena,lunch,dine_in,11,3,600,upi
+B1012,Suresh,lunch,dine_in,12,2,420,upi
+B1013,Suresh,lunch,dine_in,13,3,720,cash
+B1014,Suresh,lunch,dine_in,14,4,960,upi
+B1015,Suresh,lunch,dine_in,15,3,640,card
+B1016,Suresh,lunch,dine_in,16,2,680,upi
+B1017,Suresh,lunch,dine_in,17,4,1460,cash
+B1018,Suresh,lunch,dine_in,18,5,1040,upi
+B1019,Suresh,lunch,dine_in,19,3,800,cash
+B1020,Suresh,lunch,dine_in,20,2,340,upi
+B1021,Suresh,lunch,dine_in,21,4,1240,cash
+B1022,Priya,dinner,dine_in,22,2,620,upi
+B1023,Priya,dinner,dine_in,23,3,700,cash
+B1024,Priya,dinner,dine_in,24,4,1180,upi
+B1025,Priya,dinner,dine_in,25,3,780,card
+B1026,Priya,dinner,dine_in,26,2,420,upi
+B1027,Priya,dinner,dine_in,27,4,1340,cash
+B1028,Priya,dinner,dine_in,28,5,1020,upi
+B1029,Priya,dinner,dine_in,29,3,640,cash
+B1030,Priya,dinner,dine_in,30,2,500,upi
+B1031,Priya,dinner,dine_in,31,4,1640,cash
+B1032,Priya,dinner,dine_in,32,3,460,upi
+B1033,Priya,dinner,dine_in,33,4,1440,card
+B1034,Priya,dinner,dine_in,34,2,520,upi
+B1035,Imran,dinner,dine_in,35,2,440,upi
+B1036,Imran,dinner,dine_in,36,3,500,cash
+B1037,Imran,dinner,dine_in,37,4,1760,upi
+B1038,Imran,dinner,dine_in,38,3,540,card
+B1039,Imran,dinner,dine_in,39,2,540,upi
+B1040,Imran,dinner,dine_in,40,4,1340,cash
+B1041,Imran,dinner,dine_in,41,5,1400,upi
+B1042,Imran,dinner,dine_in,42,3,360,cash
+B1043,Imran,dinner,dine_in,43,2,760,upi
+B1044,Imran,dinner,dine_in,44,4,1300,cash
+B1045,Imran,dinner,dine_in,45,3,680,upi
+B1046,Imran,dinner,dine_in,46,4,1160,card
+B1047,Ramesh,dinner,dine_in,47,2,560,upi
+B1048,Ramesh,dinner,dine_in,48,3,400,cash
+B1049,Ramesh,dinner,dine_in,49,4,1240,upi
+B1050,Ramesh,dinner,dine_in,50,3,500,card
+B1051,Ramesh,dinner,dine_in,51,2,640,upi
+B1052,Ramesh,dinner,dine_in,52,4,1360,cash
+B1053,Ramesh,dinner,dine_in,53,5,1320,upi
+B1054,Ramesh,dinner,dine_in,54,3,480,cash
+B1055,Ramesh,dinner,dine_in,55,2,660,upi
+B1056,Ramesh,dinner,dine_in,56,4,960,cash
+B1057,Ramesh,dinner,dine_in,57,3,640,upi
+B1058,Ramesh,dinner,dine_in,58,4,1480,card
+B1059,Ramesh,dinner,dine_in,59,2,620,upi
+B1060,Priya,late_night,dine_in,60,2,400,upi
+B1061,Priya,late_night,dine_in,61,3,800,cash
+B1062,Priya,late_night,dine_in,62,4,1060,upi
+B1063,Priya,late_night,dine_in,63,3,500,card
+B1064,Priya,late_night,dine_in,64,2,620,upi
+B1065,Priya,late_night,dine_in,65,4,1580,cash
+B1066,Priya,late_night,dine_in,66,5,1240,upi
+B1067,Imran,late_night,dine_in,67,2,720,upi
+B1068,Imran,late_night,dine_in,68,3,480,cash
+B1069,Imran,late_night,dine_in,69,4,1340,upi
+B1070,Imran,late_night,dine_in,70,3,360,card
+B1071,Imran,late_night,dine_in,71,2,580,upi
+B1072,Imran,late_night,dine_in,72,4,1300,cash
+B1073,Imran,late_night,dine_in,73,5,1700,upi
+B1074,Ramesh,late_night,dine_in,74,2,400,upi
+B1075,Ramesh,late_night,dine_in,75,3,620,cash
+B1076,Ramesh,late_night,dine_in,76,4,1240,upi
+B1077,Ramesh,late_night,dine_in,77,3,500,card
+B1078,Ramesh,late_night,dine_in,78,2,440,upi
+B1079,Ramesh,late_night,dine_in,79,4,1760,cash
+B1080,Ramesh,late_night,dine_in,80,5,1240,upi
+B1081,Ramesh,late_night,dine_in,81,3,600,cash
+B1082,Counter,dinner,parcel,PARCEL,1,580,cash
+B1083,Counter,dinner,parcel,PARCEL,1,500,upi
+B1084,Counter,dinner,parcel,PARCEL,1,620,cash
+B1085,Counter,dinner,parcel,PARCEL,1,400,upi
+B1086,Counter,dinner,parcel,PARCEL,1,560,cash
+B1087,Counter,dinner,parcel,PARCEL,1,340,upi
+B1088,Counter,dinner,parcel,PARCEL,1,440,cash
+B1089,Counter,dinner,parcel,PARCEL,1,440,upi
+B1090,Counter,dinner,parcel,PARCEL,1,640,cash
+B1091,Counter,dinner,parcel,PARCEL,1,480,upi
+B1092,Counter,late_night,parcel,PARCEL,1,540,cash
+B1093,Counter,late_night,parcel,PARCEL,1,420,upi
+B1094,Counter,late_night,parcel,PARCEL,1,480,cash
+B1095,Counter,late_night,parcel,PARCEL,1,300,upi
+B1096,Counter,late_night,parcel,PARCEL,1,580,cash
+B1097,Counter,late_night,parcel,PARCEL,1,500,upi
+B1098,Delivery Desk,dinner,delivery_app,APP,1,400,delivery_app
+B1099,Delivery Desk,dinner,delivery_app,APP,1,560,delivery_app
+B1100,Delivery Desk,dinner,delivery_app,APP,1,340,delivery_app
+B1101,Delivery Desk,dinner,delivery_app,APP,1,440,delivery_app
+B1102,Delivery Desk,dinner,delivery_app,APP,1,440,delivery_app
+B1103,Delivery Desk,dinner,delivery_app,APP,1,640,delivery_app
+B1104,Delivery Desk,dinner,delivery_app,APP,1,480,delivery_app
+B1105,Delivery Desk,dinner,delivery_app,APP,1,540,delivery_app
+B1106,Delivery Desk,dinner,delivery_app,APP,1,420,delivery_app
+B1107,Delivery Desk,dinner,delivery_app,APP,1,480,delivery_app
+B1108,Delivery Desk,dinner,delivery_app,APP,1,300,delivery_app
+B1109,Delivery Desk,dinner,delivery_app,APP,1,580,delivery_app
+B1110,Delivery Desk,dinner,delivery_app,APP,1,500,delivery_app
+B1111,Delivery Desk,dinner,delivery_app,APP,1,620,delivery_app
+B1112,Delivery Desk,dinner,delivery_app,APP,1,400,delivery_app
+B1113,Delivery Desk,dinner,delivery_app,APP,1,560,delivery_app
+B1114,Delivery Desk,dinner,delivery_app,APP,1,340,delivery_app
+B1115,Delivery Desk,dinner,delivery_app,APP,1,440,delivery_app
+B1116,Delivery Desk,late_night,delivery_app,APP,1,440,delivery_app
+B1117,Delivery Desk,late_night,delivery_app,APP,1,640,delivery_app
+B1118,Delivery Desk,late_night,delivery_app,APP,1,480,delivery_app
+B1119,Delivery Desk,late_night,delivery_app,APP,1,540,delivery_app
+B1120,Delivery Desk,late_night,delivery_app,APP,1,420,delivery_app
+B1121,Delivery Desk,late_night,delivery_app,APP,1,480,delivery_app
+B1122,Delivery Desk,late_night,delivery_app,APP,1,300,delivery_app
+B1123,Delivery Desk,late_night,delivery_app,APP,1,580,delivery_app
+B1124,Delivery Desk,late_night,delivery_app,APP,1,500,delivery_app
+B1125,Delivery Desk,late_night,delivery_app,APP,1,620,delivery_app

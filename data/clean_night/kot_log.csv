@@ -1,0 +1,370 @@
+kot_id,time,dish,qty,action,bill_id,approved_by,captain,shift
+K5001,12:15,Paneer Butter Masala,1,printed,B1001,,Meena,lunch
+K5002,12:22,Butter Naan,2,printed,B1001,,Meena,lunch
+K5003,12:29,Jeera Rice,1,printed,B1001,,Meena,lunch
+K5004,12:36,Dal Tadka,1,printed,B1001,,Meena,lunch
+K5005,12:43,Chicken Tikka,1,printed,B1002,,Meena,lunch
+K5006,12:50,Butter Naan,3,printed,B1002,,Meena,lunch
+K5007,12:57,Butter Chicken,2,printed,B1003,,Meena,lunch
+K5008,13:04,Butter Naan,4,printed,B1003,,Meena,lunch
+K5009,13:11,Jeera Rice,2,printed,B1003,,Meena,lunch
+K5010,13:18,Veg Biryani,1,printed,B1003,,Meena,lunch
+K5011,13:25,Chicken Biryani,1,printed,B1004,,Meena,lunch
+K5012,13:32,Butter Naan,3,printed,B1004,,Meena,lunch
+K5013,12:15,Dal Tadka,1,printed,B1004,,Meena,lunch
+K5014,12:22,Paneer Tikka,1,printed,B1005,,Meena,lunch
+K5015,12:29,Butter Naan,2,printed,B1005,,Meena,lunch
+K5016,12:36,Jeera Rice,1,printed,B1005,,Meena,lunch
+K5017,12:43,Veg Biryani,2,printed,B1006,,Meena,lunch
+K5018,12:50,Butter Naan,4,printed,B1006,,Meena,lunch
+K5019,12:57,Chicken Tikka,1,printed,B1006,,Meena,lunch
+K5020,13:04,Dal Tadka,2,printed,B1007,,Meena,lunch
+K5021,13:11,Butter Naan,5,printed,B1007,,Meena,lunch
+K5022,13:18,Jeera Rice,2,printed,B1007,,Meena,lunch
+K5023,13:25,Butter Chicken,1,printed,B1007,,Meena,lunch
+K5024,13:32,Paneer Butter Masala,1,printed,B1008,,Meena,lunch
+K5025,12:15,Butter Naan,3,printed,B1008,,Meena,lunch
+K5026,12:22,Chicken Tikka,1,printed,B1009,,Meena,lunch
+K5027,12:29,Butter Naan,2,printed,B1009,,Meena,lunch
+K5028,12:36,Jeera Rice,1,printed,B1009,,Meena,lunch
+K5029,12:43,Butter Chicken,2,printed,B1010,,Meena,lunch
+K5030,12:50,Butter Naan,4,printed,B1010,,Meena,lunch
+K5031,12:57,Dal Tadka,1,printed,B1010,,Meena,lunch
+K5032,13:04,Veg Biryani,1,printed,B1010,,Meena,lunch
+K5033,13:11,Chicken Biryani,1,printed,B1011,,Meena,lunch
+K5034,13:18,Butter Naan,3,printed,B1011,,Meena,lunch
+K5035,13:25,Jeera Rice,1,printed,B1011,,Meena,lunch
+K5036,13:32,Paneer Tikka,1,printed,B1012,,Suresh,lunch
+K5037,12:15,Butter Naan,2,printed,B1012,,Suresh,lunch
+K5038,12:22,Veg Biryani,1,printed,B1013,,Suresh,lunch
+K5039,12:29,Butter Naan,3,printed,B1013,,Suresh,lunch
+K5040,12:36,Jeera Rice,1,printed,B1013,,Suresh,lunch
+K5041,12:43,Dal Tadka,1,printed,B1013,,Suresh,lunch
+K5042,12:50,Dal Tadka,2,printed,B1014,,Suresh,lunch
+K5043,12:57,Butter Naan,4,printed,B1014,,Suresh,lunch
+K5044,13:04,Butter Chicken,1,printed,B1014,,Suresh,lunch
+K5045,13:11,Paneer Butter Masala,1,printed,B1015,,Suresh,lunch
+K5046,13:18,Butter Naan,3,printed,B1015,,Suresh,lunch
+K5047,13:25,Jeera Rice,1,printed,B1015,,Suresh,lunch
+K5048,13:32,Chicken Tikka,1,printed,B1016,,Suresh,lunch
+K5049,12:15,Butter Naan,2,printed,B1016,,Suresh,lunch
+K5050,12:22,Dal Tadka,1,printed,B1016,,Suresh,lunch
+K5051,12:29,Butter Chicken,2,printed,B1017,,Suresh,lunch
+K5052,12:36,Butter Naan,4,printed,B1017,,Suresh,lunch
+K5053,12:43,Jeera Rice,2,printed,B1017,,Suresh,lunch
+K5054,12:50,Veg Biryani,1,printed,B1017,,Suresh,lunch
+K5055,12:57,Chicken Biryani,2,printed,B1018,,Suresh,lunch
+K5056,13:04,Butter Naan,5,printed,B1018,,Suresh,lunch
+K5057,13:11,Dal Tadka,1,printed,B1018,,Suresh,lunch
+K5058,13:18,Paneer Tikka,1,printed,B1019,,Suresh,lunch
+K5059,13:25,Butter Naan,3,printed,B1019,,Suresh,lunch
+K5060,13:32,Jeera Rice,1,printed,B1019,,Suresh,lunch
+K5061,12:15,Dal Tadka,1,printed,B1019,,Suresh,lunch
+K5062,12:22,Veg Biryani,1,printed,B1020,,Suresh,lunch
+K5063,12:29,Butter Naan,2,printed,B1020,,Suresh,lunch
+K5064,12:36,Dal Tadka,2,printed,B1021,,Suresh,lunch
+K5065,12:43,Butter Naan,4,printed,B1021,,Suresh,lunch
+K5066,12:50,Jeera Rice,2,printed,B1021,,Suresh,lunch
+K5067,12:57,Butter Chicken,1,printed,B1021,,Suresh,lunch
+K5068,19:59,Paneer Butter Masala,1,printed,B1022,,Priya,dinner
+K5069,20:06,Butter Naan,2,printed,B1022,,Priya,dinner
+K5070,20:13,Dal Tadka,1,printed,B1022,,Priya,dinner
+K5071,20:20,Chicken Tikka,1,printed,B1023,,Priya,dinner
+K5072,20:27,Butter Naan,3,printed,B1023,,Priya,dinner
+K5073,19:10,Jeera Rice,1,printed,B1023,,Priya,dinner
+K5074,19:17,Butter Chicken,2,printed,B1024,,Priya,dinner
+K5075,19:24,Butter Naan,4,printed,B1024,,Priya,dinner
+K5076,19:31,Veg Biryani,1,printed,B1024,,Priya,dinner
+K5077,19:38,Chicken Biryani,1,printed,B1025,,Priya,dinner
+K5078,19:45,Butter Naan,3,printed,B1025,,Priya,dinner
+K5079,19:52,Jeera Rice,1,printed,B1025,,Priya,dinner
+K5080,19:59,Dal Tadka,1,printed,B1025,,Priya,dinner
+K5081,20:06,Paneer Tikka,1,printed,B1026,,Priya,dinner
+K5082,20:13,Butter Naan,2,printed,B1026,,Priya,dinner
+K5083,20:20,Veg Biryani,2,printed,B1027,,Priya,dinner
+K5084,20:27,Butter Naan,4,printed,B1027,,Priya,dinner
+K5085,19:10,Jeera Rice,2,printed,B1027,,Priya,dinner
+K5086,19:17,Chicken Tikka,1,printed,B1027,,Priya,dinner
+K5087,19:24,Dal Tadka,2,printed,B1028,,Priya,dinner
+K5088,19:31,Butter Naan,5,printed,B1028,,Priya,dinner
+K5089,19:38,Butter Chicken,1,printed,B1028,,Priya,dinner
+K5090,19:45,Paneer Butter Masala,1,printed,B1029,,Priya,dinner
+K5091,19:52,Butter Naan,3,printed,B1029,,Priya,dinner
+K5092,19:59,Jeera Rice,1,printed,B1029,,Priya,dinner
+K5093,20:06,Chicken Tikka,1,printed,B1030,,Priya,dinner
+K5094,20:13,Butter Naan,2,printed,B1030,,Priya,dinner
+K5095,20:20,Butter Chicken,2,printed,B1031,,Priya,dinner
+K5096,20:27,Butter Naan,4,printed,B1031,,Priya,dinner
+K5097,19:10,Jeera Rice,2,printed,B1031,,Priya,dinner
+K5098,19:17,Dal Tadka,1,printed,B1031,,Priya,dinner
+K5099,19:24,Veg Biryani,1,printed,B1031,,Priya,dinner
+K5100,19:31,Chicken Biryani,1,printed,B1032,,Priya,dinner
+K5101,19:38,Butter Naan,3,printed,B1032,,Priya,dinner
+K5102,19:45,Paneer Tikka,2,printed,B1033,,Priya,dinner
+K5103,19:52,Butter Naan,4,printed,B1033,,Priya,dinner
+K5104,19:59,Jeera Rice,2,printed,B1033,,Priya,dinner
+K5105,20:06,Paneer Butter Masala,1,printed,B1033,,Priya,dinner
+K5106,20:13,Veg Biryani,1,printed,B1034,,Priya,dinner
+K5107,20:20,Butter Naan,2,printed,B1034,,Priya,dinner
+K5108,20:27,Dal Tadka,1,printed,B1034,,Priya,dinner
+K5109,19:10,Dal Tadka,1,printed,B1035,,Imran,dinner
+K5110,19:17,Butter Naan,2,printed,B1035,,Imran,dinner
+K5111,19:24,Jeera Rice,1,printed,B1035,,Imran,dinner
+K5112,19:31,Paneer Butter Masala,1,printed,B1036,,Imran,dinner
+K5113,19:38,Butter Naan,3,printed,B1036,,Imran,dinner
+K5114,19:45,Chicken Tikka,2,printed,B1037,,Imran,dinner
+K5115,19:52,Butter Naan,4,printed,B1037,,Imran,dinner
+K5116,19:59,Jeera Rice,2,printed,B1037,,Imran,dinner
+K5117,20:06,Dal Tadka,1,printed,B1037,,Imran,dinner
+K5118,20:13,Paneer Tikka,1,printed,B1037,,Imran,dinner
+K5119,20:20,Butter Chicken,1,printed,B1038,,Imran,dinner
+K5120,20:27,Butter Naan,3,printed,B1038,,Imran,dinner
+K5121,19:10,Chicken Biryani,1,printed,B1039,,Imran,dinner
+K5122,19:17,Butter Naan,2,printed,B1039,,Imran,dinner
+K5123,19:24,Jeera Rice,1,printed,B1039,,Imran,dinner
+K5124,19:31,Paneer Tikka,2,printed,B1040,,Imran,dinner
+K5125,19:38,Butter Naan,4,printed,B1040,,Imran,dinner
+K5126,19:45,Dal Tadka,1,printed,B1040,,Imran,dinner
+K5127,19:52,Paneer Butter Masala,1,printed,B1040,,Imran,dinner
+K5128,19:59,Veg Biryani,2,printed,B1041,,Imran,dinner
+K5129,20:06,Butter Naan,5,printed,B1041,,Imran,dinner
+K5130,20:13,Jeera Rice,2,printed,B1041,,Imran,dinner
+K5131,20:20,Chicken Tikka,1,printed,B1041,,Imran,dinner
+K5132,20:27,Dal Tadka,1,printed,B1042,,Imran,dinner
+K5133,19:10,Butter Naan,3,printed,B1042,,Imran,dinner
+K5134,19:17,Paneer Butter Masala,1,printed,B1043,,Imran,dinner
+K5135,19:24,Butter Naan,2,printed,B1043,,Imran,dinner
+K5136,19:31,Jeera Rice,1,printed,B1043,,Imran,dinner
+K5137,19:38,Dal Tadka,1,printed,B1043,,Imran,dinner
+K5138,19:45,Chicken Tikka,2,printed,B1044,,Imran,dinner
+K5139,19:52,Butter Naan,4,printed,B1044,,Imran,dinner
+K5140,19:59,Paneer Tikka,1,printed,B1044,,Imran,dinner
+K5141,20:06,Butter Chicken,1,printed,B1045,,Imran,dinner
+K5142,20:13,Butter Naan,3,printed,B1045,,Imran,dinner
+K5143,20:20,Jeera Rice,1,printed,B1045,,Imran,dinner
+K5144,20:27,Chicken Biryani,2,printed,B1046,,Imran,dinner
+K5145,19:10,Butter Naan,4,printed,B1046,,Imran,dinner
+K5146,19:17,Dal Tadka,1,printed,B1046,,Imran,dinner
+K5147,19:24,Dal Tadka,1,printed,B1046,,Imran,dinner
+K5148,19:31,Paneer Tikka,1,printed,B1047,,Ramesh,dinner
+K5149,19:38,Butter Naan,2,printed,B1047,,Ramesh,dinner
+K5150,19:45,Jeera Rice,1,printed,B1047,,Ramesh,dinner
+K5151,19:52,Veg Biryani,1,printed,B1048,,Ramesh,dinner
+K5152,19:59,Butter Naan,3,printed,B1048,,Ramesh,dinner
+K5153,20:06,Dal Tadka,2,printed,B1049,,Ramesh,dinner
+K5154,20:13,Butter Naan,4,printed,B1049,,Ramesh,dinner
+K5155,20:20,Jeera Rice,2,printed,B1049,,Ramesh,dinner
+K5156,20:27,Butter Chicken,1,printed,B1049,,Ramesh,dinner
+K5157,19:10,Paneer Butter Masala,1,printed,B1050,,Ramesh,dinner
+K5158,19:17,Butter Naan,3,printed,B1050,,Ramesh,dinner
+K5159,19:24,Chicken Tikka,1,printed,B1051,,Ramesh,dinner
+K5160,19:31,Butter Naan,2,printed,B1051,,Ramesh,dinner
+K5161,19:38,Jeera Rice,1,printed,B1051,,Ramesh,dinner
+K5162,19:45,Butter Chicken,2,printed,B1052,,Ramesh,dinner
+K5163,19:52,Butter Naan,4,printed,B1052,,Ramesh,dinner
+K5164,19:59,Dal Tadka,1,printed,B1052,,Ramesh,dinner
+K5165,20:06,Veg Biryani,1,printed,B1052,,Ramesh,dinner
+K5166,20:13,Chicken Biryani,2,printed,B1053,,Ramesh,dinner
+K5167,20:20,Butter Naan,5,printed,B1053,,Ramesh,dinner
+K5168,20:27,Jeera Rice,2,printed,B1053,,Ramesh,dinner
+K5169,19:10,Dal Tadka,1,printed,B1053,,Ramesh,dinner
+K5170,19:17,Paneer Tikka,1,printed,B1054,,Ramesh,dinner
+K5171,19:24,Butter Naan,3,printed,B1054,,Ramesh,dinner
+K5172,19:31,Veg Biryani,1,printed,B1055,,Ramesh,dinner
+K5173,19:38,Butter Naan,2,printed,B1055,,Ramesh,dinner
+K5174,19:45,Jeera Rice,1,printed,B1055,,Ramesh,dinner
+K5175,19:52,Dal Tadka,1,printed,B1055,,Ramesh,dinner
+K5176,19:59,Dal Tadka,2,printed,B1056,,Ramesh,dinner
+K5177,20:06,Butter Naan,4,printed,B1056,,Ramesh,dinner
+K5178,20:13,Butter Chicken,1,printed,B1056,,Ramesh,dinner
+K5179,20:20,Paneer Butter Masala,1,printed,B1057,,Ramesh,dinner
+K5180,20:27,Butter Naan,3,printed,B1057,,Ramesh,dinner
+K5181,19:10,Jeera Rice,1,printed,B1057,,Ramesh,dinner
+K5182,19:17,Chicken Tikka,2,printed,B1058,,Ramesh,dinner
+K5183,19:24,Butter Naan,4,printed,B1058,,Ramesh,dinner
+K5184,19:31,Dal Tadka,1,printed,B1058,,Ramesh,dinner
+K5185,19:38,Paneer Tikka,1,printed,B1058,,Ramesh,dinner
+K5186,19:45,Butter Chicken,1,printed,B1059,,Ramesh,dinner
+K5187,19:52,Butter Naan,2,printed,B1059,,Ramesh,dinner
+K5188,19:59,Jeera Rice,1,printed,B1059,,Ramesh,dinner
+K5189,23:31,Chicken Biryani,1,printed,B1060,,Priya,late_night
+K5190,23:38,Butter Naan,2,printed,B1060,,Priya,late_night
+K5191,23:45,Paneer Tikka,1,printed,B1061,,Priya,late_night
+K5192,23:52,Butter Naan,3,printed,B1061,,Priya,late_night
+K5193,22:35,Jeera Rice,1,printed,B1061,,Priya,late_night
+K5194,22:42,Dal Tadka,1,printed,B1061,,Priya,late_night
+K5195,22:49,Veg Biryani,2,printed,B1062,,Priya,late_night
+K5196,22:56,Butter Naan,4,printed,B1062,,Priya,late_night
+K5197,23:03,Chicken Tikka,1,printed,B1062,,Priya,late_night
+K5198,23:10,Dal Tadka,1,printed,B1063,,Priya,late_night
+K5199,23:17,Butter Naan,3,printed,B1063,,Priya,late_night
+K5200,23:24,Jeera Rice,1,printed,B1063,,Priya,late_night
+K5201,23:31,Paneer Butter Masala,1,printed,B1064,,Priya,late_night
+K5202,23:38,Butter Naan,2,printed,B1064,,Priya,late_night
+K5203,23:45,Dal Tadka,1,printed,B1064,,Priya,late_night
+K5204,23:52,Chicken Tikka,2,printed,B1065,,Priya,late_night
+K5205,22:35,Butter Naan,4,printed,B1065,,Priya,late_night
+K5206,22:42,Jeera Rice,2,printed,B1065,,Priya,late_night
+K5207,22:49,Paneer Tikka,1,printed,B1065,,Priya,late_night
+K5208,22:56,Butter Chicken,2,printed,B1066,,Priya,late_night
+K5209,23:03,Butter Naan,5,printed,B1066,,Priya,late_night
+K5210,23:10,Veg Biryani,1,printed,B1066,,Priya,late_night
+K5211,23:17,Chicken Biryani,1,printed,B1067,,Imran,late_night
+K5212,23:24,Butter Naan,2,printed,B1067,,Imran,late_night
+K5213,23:31,Jeera Rice,1,printed,B1067,,Imran,late_night
+K5214,23:38,Dal Tadka,1,printed,B1067,,Imran,late_night
+K5215,23:45,Paneer Tikka,1,printed,B1068,,Imran,late_night
+K5216,23:52,Butter Naan,3,printed,B1068,,Imran,late_night
+K5217,22:35,Veg Biryani,2,printed,B1069,,Imran,late_night
+K5218,22:42,Butter Naan,4,printed,B1069,,Imran,late_night
+K5219,22:49,Jeera Rice,2,printed,B1069,,Imran,late_night
+K5220,22:56,Chicken Tikka,1,printed,B1069,,Imran,late_night
+K5221,23:03,Dal Tadka,1,printed,B1070,,Imran,late_night
+K5222,23:10,Butter Naan,3,printed,B1070,,Imran,late_night
+K5223,23:17,Paneer Butter Masala,1,printed,B1071,,Imran,late_night
+K5224,23:24,Butter Naan,2,printed,B1071,,Imran,late_night
+K5225,23:31,Jeera Rice,1,printed,B1071,,Imran,late_night
+K5226,23:38,Chicken Tikka,2,printed,B1072,,Imran,late_night
+K5227,23:45,Butter Naan,4,printed,B1072,,Imran,late_night
+K5228,23:52,Paneer Tikka,1,printed,B1072,,Imran,late_night
+K5229,22:35,Butter Chicken,2,printed,B1073,,Imran,late_night
+K5230,22:42,Butter Naan,5,printed,B1073,,Imran,late_night
+K5231,22:49,Jeera Rice,2,printed,B1073,,Imran,late_night
+K5232,22:56,Dal Tadka,1,printed,B1073,,Imran,late_night
+K5233,23:03,Veg Biryani,1,printed,B1073,,Imran,late_night
+K5234,23:10,Chicken Biryani,1,printed,B1074,,Ramesh,late_night
+K5235,23:17,Butter Naan,2,printed,B1074,,Ramesh,late_night
+K5236,23:24,Paneer Tikka,1,printed,B1075,,Ramesh,late_night
+K5237,23:31,Butter Naan,3,printed,B1075,,Ramesh,late_night
+K5238,23:38,Jeera Rice,1,printed,B1075,,Ramesh,late_night
+K5239,23:45,Veg Biryani,2,printed,B1076,,Ramesh,late_night
+K5240,23:52,Butter Naan,4,printed,B1076,,Ramesh,late_night
+K5241,22:35,Dal Tadka,1,printed,B1076,,Ramesh,late_night
+K5242,22:42,Chicken Tikka,1,printed,B1076,,Ramesh,late_night
+K5243,22:49,Dal Tadka,1,printed,B1077,,Ramesh,late_night
+K5244,22:56,Butter Naan,3,printed,B1077,,Ramesh,late_night
+K5245,23:03,Jeera Rice,1,printed,B1077,,Ramesh,late_night
+K5246,23:10,Paneer Butter Masala,1,printed,B1078,,Ramesh,late_night
+K5247,23:17,Butter Naan,2,printed,B1078,,Ramesh,late_night
+K5248,23:24,Chicken Tikka,2,printed,B1079,,Ramesh,late_night
+K5249,23:31,Butter Naan,4,printed,B1079,,Ramesh,late_night
+K5250,23:38,Jeera Rice,2,printed,B1079,,Ramesh,late_night
+K5251,23:45,Dal Tadka,1,printed,B1079,,Ramesh,late_night
+K5252,23:52,Paneer Tikka,1,printed,B1079,,Ramesh,late_night
+K5253,22:35,Butter Chicken,2,printed,B1080,,Ramesh,late_night
+K5254,22:42,Butter Naan,5,printed,B1080,,Ramesh,late_night
+K5255,22:49,Veg Biryani,1,printed,B1080,,Ramesh,late_night
+K5256,22:56,Chicken Biryani,1,printed,B1081,,Ramesh,late_night
+K5257,23:03,Butter Naan,3,printed,B1081,,Ramesh,late_night
+K5258,23:10,Jeera Rice,1,printed,B1081,,Ramesh,late_night
+K5259,19:52,Paneer Butter Masala,1,printed,B1082,,Counter,dinner
+K5260,19:59,Butter Naan,2,printed,B1082,,Counter,dinner
+K5261,20:06,Jeera Rice,1,printed,B1082,,Counter,dinner
+K5262,20:13,Chicken Tikka,1,printed,B1083,,Counter,dinner
+K5263,20:20,Butter Naan,2,printed,B1083,,Counter,dinner
+K5264,20:27,Butter Chicken,1,printed,B1084,,Counter,dinner
+K5265,19:10,Butter Naan,2,printed,B1084,,Counter,dinner
+K5266,19:17,Jeera Rice,1,printed,B1084,,Counter,dinner
+K5267,19:24,Chicken Biryani,1,printed,B1085,,Counter,dinner
+K5268,19:31,Butter Naan,2,printed,B1085,,Counter,dinner
+K5269,19:38,Paneer Tikka,1,printed,B1086,,Counter,dinner
+K5270,19:45,Butter Naan,2,printed,B1086,,Counter,dinner
+K5271,19:52,Jeera Rice,1,printed,B1086,,Counter,dinner
+K5272,19:59,Veg Biryani,1,printed,B1087,,Counter,dinner
+K5273,20:06,Butter Naan,2,printed,B1087,,Counter,dinner
+K5274,20:13,Dal Tadka,1,printed,B1088,,Counter,dinner
+K5275,20:20,Butter Naan,2,printed,B1088,,Counter,dinner
+K5276,20:27,Jeera Rice,1,printed,B1088,,Counter,dinner
+K5277,19:10,Paneer Butter Masala,1,printed,B1089,,Counter,dinner
+K5278,19:17,Butter Naan,2,printed,B1089,,Counter,dinner
+K5279,19:24,Chicken Tikka,1,printed,B1090,,Counter,dinner
+K5280,19:31,Butter Naan,2,printed,B1090,,Counter,dinner
+K5281,19:38,Jeera Rice,1,printed,B1090,,Counter,dinner
+K5282,19:45,Butter Chicken,1,printed,B1091,,Counter,dinner
+K5283,19:52,Butter Naan,2,printed,B1091,,Counter,dinner
+K5284,23:24,Chicken Biryani,1,printed,B1092,,Counter,late_night
+K5285,23:31,Butter Naan,2,printed,B1092,,Counter,late_night
+K5286,23:38,Jeera Rice,1,printed,B1092,,Counter,late_night
+K5287,23:45,Paneer Tikka,1,printed,B1093,,Counter,late_night
+K5288,23:52,Butter Naan,2,printed,B1093,,Counter,late_night
+K5289,22:35,Veg Biryani,1,printed,B1094,,Counter,late_night
+K5290,22:42,Butter Naan,2,printed,B1094,,Counter,late_night
+K5291,22:49,Jeera Rice,1,printed,B1094,,Counter,late_night
+K5292,22:56,Dal Tadka,1,printed,B1095,,Counter,late_night
+K5293,23:03,Butter Naan,2,printed,B1095,,Counter,late_night
+K5294,23:10,Paneer Butter Masala,1,printed,B1096,,Counter,late_night
+K5295,23:17,Butter Naan,2,printed,B1096,,Counter,late_night
+K5296,23:24,Jeera Rice,1,printed,B1096,,Counter,late_night
+K5297,23:31,Chicken Tikka,1,printed,B1097,,Counter,late_night
+K5298,23:38,Butter Naan,2,printed,B1097,,Counter,late_night
+K5299,20:20,Chicken Biryani,1,printed,B1098,,Delivery Desk,dinner
+K5300,20:27,Butter Naan,2,printed,B1098,,Delivery Desk,dinner
+K5301,19:10,Paneer Tikka,1,printed,B1099,,Delivery Desk,dinner
+K5302,19:17,Butter Naan,2,printed,B1099,,Delivery Desk,dinner
+K5303,19:24,Jeera Rice,1,printed,B1099,,Delivery Desk,dinner
+K5304,19:31,Veg Biryani,1,printed,B1100,,Delivery Desk,dinner
+K5305,19:38,Butter Naan,2,printed,B1100,,Delivery Desk,dinner
+K5306,19:45,Dal Tadka,1,printed,B1101,,Delivery Desk,dinner
+K5307,19:52,Butter Naan,2,printed,B1101,,Delivery Desk,dinner
+K5308,19:59,Jeera Rice,1,printed,B1101,,Delivery Desk,dinner
+K5309,20:06,Paneer Butter Masala,1,printed,B1102,,Delivery Desk,dinner
+K5310,20:13,Butter Naan,2,printed,B1102,,Delivery Desk,dinner
+K5311,20:20,Chicken Tikka,1,printed,B1103,,Delivery Desk,dinner
+K5312,20:27,Butter Naan,2,printed,B1103,,Delivery Desk,dinner
+K5313,19:10,Jeera Rice,1,printed,B1103,,Delivery Desk,dinner
+K5314,19:17,Butter Chicken,1,printed,B1104,,Delivery Desk,dinner
+K5315,19:24,Butter Naan,2,printed,B1104,,Delivery Desk,dinner
+K5316,19:31,Chicken Biryani,1,printed,B1105,,Delivery Desk,dinner
+K5317,19:38,Butter Naan,2,printed,B1105,,Delivery Desk,dinner
+K5318,19:45,Jeera Rice,1,printed,B1105,,Delivery Desk,dinner
+K5319,19:52,Paneer Tikka,1,printed,B1106,,Delivery Desk,dinner
+K5320,19:59,Butter Naan,2,printed,B1106,,Delivery Desk,dinner
+K5321,20:06,Veg Biryani,1,printed,B1107,,Delivery Desk,dinner
+K5322,20:13,Butter Naan,2,printed,B1107,,Delivery Desk,dinner
+K5323,20:20,Jeera Rice,1,printed,B1107,,Delivery Desk,dinner
+K5324,20:27,Dal Tadka,1,printed,B1108,,Delivery Desk,dinner
+K5325,19:10,Butter Naan,2,printed,B1108,,Delivery Desk,dinner
+K5326,19:17,Paneer Butter Masala,1,printed,B1109,,Delivery Desk,dinner
+K5327,19:24,Butter Naan,2,printed,B1109,,Delivery Desk,dinner
+K5328,19:31,Jeera Rice,1,printed,B1109,,Delivery Desk,dinner
+K5329,19:38,Chicken Tikka,1,printed,B1110,,Delivery Desk,dinner
+K5330,19:45,Butter Naan,2,printed,B1110,,Delivery Desk,dinner
+K5331,19:52,Butter Chicken,1,printed,B1111,,Delivery Desk,dinner
+K5332,19:59,Butter Naan,2,printed,B1111,,Delivery Desk,dinner
+K5333,20:06,Jeera Rice,1,printed,B1111,,Delivery Desk,dinner
+K5334,20:13,Chicken Biryani,1,printed,B1112,,Delivery Desk,dinner
+K5335,20:20,Butter Naan,2,printed,B1112,,Delivery Desk,dinner
+K5336,20:27,Paneer Tikka,1,printed,B1113,,Delivery Desk,dinner
+K5337,19:10,Butter Naan,2,printed,B1113,,Delivery Desk,dinner
+K5338,19:17,Jeera Rice,1,printed,B1113,,Delivery Desk,dinner
+K5339,19:24,Veg Biryani,1,printed,B1114,,Delivery Desk,dinner
+K5340,19:31,Butter Naan,2,printed,B1114,,Delivery Desk,dinner
+K5341,19:38,Dal Tadka,1,printed,B1115,,Delivery Desk,dinner
+K5342,19:45,Butter Naan,2,printed,B1115,,Delivery Desk,dinner
+K5343,19:52,Jeera Rice,1,printed,B1115,,Delivery Desk,dinner
+K5344,23:24,Paneer Butter Masala,1,printed,B1116,,Delivery Desk,late_night
+K5345,23:31,Butter Naan,2,printed,B1116,,Delivery Desk,late_night
+K5346,23:38,Chicken Tikka,1,printed,B1117,,Delivery Desk,late_night
+K5347,23:45,Butter Naan,2,printed,B1117,,Delivery Desk,late_night
+K5348,23:52,Jeera Rice,1,printed,B1117,,Delivery Desk,late_night
+K5349,22:35,Butter Chicken,1,printed,B1118,,Delivery Desk,late_night
+K5350,22:42,Butter Naan,2,printed,B1118,,Delivery Desk,late_night
+K5351,22:49,Chicken Biryani,1,printed,B1119,,Delivery Desk,late_night
+K5352,22:56,Butter Naan,2,printed,B1119,,Delivery Desk,late_night
+K5353,23:03,Jeera Rice,1,printed,B1119,,Delivery Desk,late_night
+K5354,23:10,Paneer Tikka,1,printed,B1120,,Delivery Desk,late_night
+K5355,23:17,Butter Naan,2,printed,B1120,,Delivery Desk,late_night
+K5356,23:24,Veg Biryani,1,printed,B1121,,Delivery Desk,late_night
+K5357,23:31,Butter Naan,2,printed,B1121,,Delivery Desk,late_night
+K5358,23:38,Jeera Rice,1,printed,B1121,,Delivery Desk,late_night
+K5359,23:45,Dal Tadka,1,printed,B1122,,Delivery Desk,late_night
+K5360,23:52,Butter Naan,2,printed,B1122,,Delivery Desk,late_night
+K5361,22:35,Paneer Butter Masala,1,printed,B1123,,Delivery Desk,late_night
+K5362,22:42,Butter Naan,2,printed,B1123,,Delivery Desk,late_night
+K5363,22:49,Jeera Rice,1,printed,B1123,,Delivery Desk,late_night
+K5364,22:56,Chicken Tikka,1,printed,B1124,,Delivery Desk,late_night
+K5365,23:03,Butter Naan,2,printed,B1124,,Delivery Desk,late_night
+K5366,23:10,Butter Chicken,1,printed,B1125,,Delivery Desk,late_night
+K5367,23:17,Butter Naan,2,printed,B1125,,Delivery Desk,late_night
+K5368,23:24,Jeera Rice,1,printed,B1125,,Delivery Desk,late_night
+K5369,20:18,Veg Biryani,1,deleted,,Manager Anika,Imran,dinner
